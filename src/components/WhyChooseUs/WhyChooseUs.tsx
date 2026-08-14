@@ -22,20 +22,20 @@ export default function WhyChooseUs() {
 
     {
       icon: ShieldCheck,
-      title: t.whyChooseUs.cards.adaTitle,
-      text: t.whyChooseUs.cards.adaText,
+      title: t.why.adaTitle,
+      text: t.why.adaText,
     },
 
     {
       icon: ScanLine,
-      title: t.whyChooseUs.cards.digitalTitle,
-      text: t.whyChooseUs.cards.digitalText,
+      title: t.why.digitalTitle,
+      text: t.why.digitalText,
     },
 
     {
       icon: HeartHandshake,
-      title: t.whyChooseUs.cards.personalizedTitle,
-      text: t.whyChooseUs.cards.personalizedText,
+      title: t.why.personalizedTitle,
+      text: t.why.personalizedText,
     },
 
   ];
@@ -50,13 +50,12 @@ export default function WhyChooseUs() {
 
         {/* ================= HEADER ================= */}
 
-
         <div className="why-header">
 
 
           <span className="why-label">
 
-            {t.whyChooseUs.label}
+            {t.why.label}
 
           </span>
 
@@ -64,13 +63,13 @@ export default function WhyChooseUs() {
 
           <h2>
 
-            {t.whyChooseUs.titleFirst}
+            {t.why.titleFirst}
 
             <br />
 
             <span>
 
-              {t.whyChooseUs.titleSecond}
+              {t.why.titleSecond}
 
             </span>
 
@@ -80,7 +79,7 @@ export default function WhyChooseUs() {
 
           <p className="why-description">
 
-            {t.whyChooseUs.description}
+            {t.why.description}
 
           </p>
 
@@ -90,7 +89,6 @@ export default function WhyChooseUs() {
 
 
         {/* ================= CARDS ================= */}
-
 
 
         <div className="why-cards">
@@ -157,13 +155,10 @@ export default function WhyChooseUs() {
         {/* ================= LOCATION BAR ================= */}
 
 
-
         <div className="why-location">
 
 
-
           <div className="why-location-left">
-
 
 
             <div className="why-location-icon">
@@ -180,29 +175,26 @@ export default function WhyChooseUs() {
             <div>
 
 
-
               <h3>
 
-                {t.whyChooseUs.locationTitle}
+                {t.why.locationTitle}
 
               </h3>
 
 
 
-
               <p>
 
-                {t.whyChooseUs.locationText}
+                {t.why.locationText}
 
               </p>
-
 
 
             </div>
 
 
-
           </div>
+
 
 
 
@@ -222,9 +214,7 @@ export default function WhyChooseUs() {
           </div>
 
 
-
         </div>
-
 
 
 
@@ -233,15 +223,13 @@ export default function WhyChooseUs() {
         {/* ================= CTA ================= */}
 
 
-
         <div className="why-cta">
-
 
 
           <span className="why-cta-badge">
 
 
-            {t.whyChooseUs.ctaBadge}
+            {t.why.badge}
 
 
           </span>
@@ -249,18 +237,14 @@ export default function WhyChooseUs() {
 
 
 
-
           <h3>
 
 
-            {t.whyChooseUs.ctaTitleFirst}
-
+            {t.why.ctaTitleFirst}
 
             <br />
 
-
-            {t.whyChooseUs.ctaTitleSecond}
-
+            {t.why.ctaTitleSecond}
 
 
           </h3>
@@ -269,16 +253,13 @@ export default function WhyChooseUs() {
 
 
 
-
           <p>
 
 
-            {t.whyChooseUs.ctaText}
-
+            {t.why.ctaText}
 
 
           </p>
-
 
 
 
@@ -293,16 +274,13 @@ export default function WhyChooseUs() {
           >
 
 
-
-            {t.whyChooseUs.ctaButton}
-
+            {t.why.button}
 
 
             <ArrowRight size={18} />
 
 
           </Link>
-
 
 
 

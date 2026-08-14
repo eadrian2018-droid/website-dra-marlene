@@ -597,10 +597,10 @@ statsFourText:
       "Odontología Honesta y Conservadora",
 
   },
+why: {
 
-  whyChooseUs: {
-
-  label: "POR QUÉ ELEGIRNOS",
+  label:
+    "POR QUÉ ELEGIRNOS",
 
   titleFirst:
     "Odontología con",
@@ -608,33 +608,30 @@ statsFourText:
   titleSecond:
     "Experiencia Diseñada para Ti.",
 
+
   description:
-    "En Dra. Marlene Group combinamos tecnología avanzada, atención personalizada y excelencia clínica para crear una experiencia cómoda, honesta y completamente enfocada en tu sonrisa.",
+    "...",
 
 
-  cards: {
+  adaTitle:
+    "Miembro ADA",
 
-    adaTitle:
-      "Miembro ADA",
-
-    adaText:
-      "Comprometidos con estándares reconocidos internacionalmente, educación continua y una odontología basada en evidencia.",
+  adaText:
+    "Comprometidos con estándares reconocidos internacionalmente, educación continua y una odontología basada en evidencia.",
 
 
-    digitalTitle:
-      "Odontología Digital Moderna",
+  digitalTitle:
+    "Odontología Digital Moderna",
 
-    digitalText:
-      "La tecnología digital avanzada permite diagnósticos más precisos, mayor comodidad y resultados más predecibles.",
+  digitalText:
+    "La tecnología digital avanzada permite diagnósticos más precisos, mayor comodidad y resultados más predecibles.",
 
 
-    personalizedTitle:
-      "Atención Personalizada",
+  personalizedTitle:
+    "Atención Personalizada",
 
-    personalizedText:
-      "Cada plan de tratamiento se adapta específicamente a tus objetivos, tu salud y tu sonrisa.",
-
-  },
+  personalizedText:
+    "Cada plan de tratamiento se adapta específicamente a tus objetivos, tu salud y tu sonrisa.",
 
 
   locationTitle:
@@ -648,7 +645,7 @@ statsFourText:
     "DRA. MARLENE GROUP",
 
   ctaTitleFirst:
-    "Creemos",
+    "Construyamos",
 
   ctaTitleSecond:
     "Tu Mejor Sonrisa.",
