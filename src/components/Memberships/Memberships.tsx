@@ -7,7 +7,13 @@ import {
   HeartHandshake,
 } from "lucide-react";
 
+import { useLanguage } from "../../context/LanguageContext";
+
+
 export default function Memberships() {
+
+  const { t } = useLanguage();
+
 
   return (
 
@@ -15,62 +21,71 @@ export default function Memberships() {
 
       <div className="container">
 
+
         <div className="memberships-header">
+
 
           <span className="section-tag">
 
-            Professional Memberships
+            {t.memberships.tag}
 
           </span>
 
 
+
           <h2>
 
-            Committed to Excellence
+            {t.memberships.titleFirst}
+
             <br />
-            Through Continuing Education
+
+            {t.memberships.titleSecond}
 
           </h2>
 
 
+
           <p>
 
-            Professional memberships and continuing education
-            reflect Dr. Marlene's commitment to providing
-            modern, ethical, and evidence-based dental care
-            for every patient.
+            {t.memberships.description}
 
           </p>
 
+
         </div>
+
 
 
         <div className="memberships-grid">
 
 
+
           <div className="membership-item">
+
 
             <Award className="membership-icon" />
 
 
+
             <h3>
 
-              American Dental
-              Association
+              {t.memberships.adaTitle}
 
             </h3>
 
 
+
             <span>
 
-              International Member
+              {t.memberships.adaMember}
 
             </span>
 
 
+
             <small className="membership-id">
 
-              ADA Member ID: 454707887
+              {t.memberships.adaId}
 
             </small>
 
@@ -79,77 +94,95 @@ export default function Memberships() {
 
 
 
+
+
           <div className="membership-item">
+
 
             <ShieldCheck className="membership-icon" />
 
 
+
             <h3>
 
-              Evidence-Based
-              Dentistry
+              {t.memberships.evidenceTitle}
 
             </h3>
 
 
+
             <span>
 
-              Modern Clinical Standards
+              {t.memberships.evidenceText}
 
             </span>
+
 
           </div>
 
 
 
+
+
           <div className="membership-item">
+
 
             <GraduationCap className="membership-icon" />
 
 
+
             <h3>
 
-              Continuing
-              Education
+              {t.memberships.educationTitle}
 
             </h3>
 
 
+
             <span>
 
-              Advanced Training Every Year
+              {t.memberships.educationText}
 
             </span>
 
+
           </div>
+
+
 
 
 
           <div className="membership-item">
 
+
             <HeartHandshake className="membership-icon" />
+
 
 
             <h3>
 
-              Personalized
-              Patient Care
+              {t.memberships.careTitle}
 
             </h3>
 
 
+
             <span>
 
-              Honest & Conservative Dentistry
+              {t.memberships.careText}
 
             </span>
+
 
           </div>
 
 
+
         </div>
 
+
       </div>
+
 
     </section>
 
