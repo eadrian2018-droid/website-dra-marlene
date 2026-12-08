@@ -3,11 +3,11 @@ export const site = {
 
   doctorName: "Dra. Marlene Verdugo",
 
-  phone: "+52 653 208 0587",
+  phone: "+1 928 408 9944",
 
-  phoneLink: "526532080587",
+  phoneLink: "19284089944",
 
-  whatsapp: "526532080587",
+  whatsapp: "19284089944",
 
   email: "dra.marlene.v@gmail.com",
 

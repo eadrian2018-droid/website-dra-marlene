@@ -141,7 +141,7 @@ export default function Footer() {
 
 
             <a
-              href="https://wa.me/526532080587"
+              href={`https://wa.me/${site.whatsapp}`}
               target="_blank"
               rel="noreferrer"
             >

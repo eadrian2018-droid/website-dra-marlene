@@ -12,7 +12,7 @@ const es = {
       "Equipo Bilingüe",
 
     phone:
-      "+52 653 208 0587",
+      "+1 928 408 9944",
 
     insurance:
       "Aceptamos la mayoría de seguros de EE. UU.",
@@ -442,7 +442,7 @@ statsFourText:
 
 
     phone:
-      "+52 653 208 0587",
+      "+1 928 408 9944",
 
 
     emailTitle:

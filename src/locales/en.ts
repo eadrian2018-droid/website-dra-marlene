@@ -12,7 +12,7 @@ const en = {
       "English-Speaking Team",
 
     phone:
-      "+52 653 208 0587",
+      "+1 928 408 9944",
 
     insurance:
       "Most U.S. Insurance Accepted",
@@ -509,7 +509,7 @@ const en = {
 
 
     phone:
-      "+52 653 208 0587",
+      "+1 928 408 9944",
 
 
 
